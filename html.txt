@@ -1,0 +1,6 @@
+<html>
+<head>
+<tittle>my website <tittle>
+<lin rel"stylesheet" href="style.css">
+<//head>
+<body>
